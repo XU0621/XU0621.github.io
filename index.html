@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>徐老师的自习室 · 初高中线上学业辅导</title>
+<meta name="description" content="徐老师的初高中线上自习室，分享数学、英语、物理、化学、生物的学习思路，了解一对一辅导与录屏题解。">
+<style>
+*{box-sizing:border-box}
+:root{--blue:#244fd8;--ink:#14294b;--gray:#475b74;--line:#dce2ea;--paper:#faf9f4}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main,header,footer{width:min(1100px,90%);margin:auto}
+a{color:inherit;text-decoration:none}a:hover{color:var(--blue)}
+header,nav,.brand,.row,.actions,footer{display:flex;align-items:center;gap:24px}
+header,footer,.row{justify-content:space-between}
+header{height:86px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:20px;gap:10px}
+nav{font-size:15px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:12px 22px;border-radius:10px;background:var(--blue);color:white;font-weight:650}
+.btn:hover{background:#163aa9;color:white}
+nav .btn{padding:7px 17px}
+.hero,.pair,.profile,.info{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.hero{align-items:center;padding:76px 0 84px;gap:5%}
+.tag,small{color:var(--blue);font-size:14px;font-weight:700;letter-spacing:1px}
+.tag:before{content:"";display:inline-block;width:26px;height:3px;vertical-align:middle;background:currentColor;margin-right:10px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(42px,5.1vw,68px);line-height:1.26;letter-spacing:-.045em;margin:20px 0 26px}
+em{font-style:normal;color:var(--blue);position:relative;white-space:nowrap}
+em svg{position:absolute;width:100%;bottom:-8px;left:0}
+p,li,dd{color:var(--gray)}
+.hero p{font-size:18px;max-width:445px}
+.actions{margin-top:32px;flex-wrap:wrap;font-weight:600}
+.note{position:relative;background:white;border:1px solid #cbd6e5;border-radius:16px;box-shadow:6px 7px 0 #e0e7fb,0 16px 32px #2136680b;padding:23px 28px 20px}
+.note:before{content:"";position:absolute;top:-13px;left:37%;width:26%;height:26px;background:#ffda7ec4;transform:rotate(-4deg)}
+.note h3{font-size:19px;margin:7px 0 12px}
+.graph{display:block;width:100%;background:#f7faff;border-radius:9px}
+label.row{margin:13px 0 5px;gap:12px;font-size:14px}
+input{width:100%;min-width:40px;accent-color:var(--blue);cursor:pointer;height:30px}
+output{white-space:nowrap;font-weight:bold;color:var(--blue);min-width:48px}
+.note p{font-size:14px}
+section+section{border-top:1px solid var(--line);padding:58px 0}
+h2{font-size:clamp(27px,3vw,38px);line-height:1.4;margin:8px 0 28px;letter-spacing:-.03em}
+article{padding:32px;background:white;border:1px solid var(--line);border-radius:18px}
+article h3{font-size:26px;margin:8px 0}
+article:first-child{background:#ebf0ff;border-color:#d7e1ff}
+article:nth-child(2){background:#fff1d9;border-color:#f4dfba}
+article:nth-child(2) small{color:#924410}
+ul{padding-left:20px;margin:16px 0 0}li+li{margin-top:6px}
+.tip{font-size:14px;margin-top:18px}
+.profile,.info{grid-template-columns:35% 1fr;gap:6%}
+.profile h2{margin-bottom:14px}
+dl{margin:0}dt{font-weight:700;font-size:18px}dd{margin:4px 0 0}
+dt:not(:first-child){border-top:1px solid var(--line);margin-top:17px;padding-top:17px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-size:18px;font-weight:650}details p{padding:10px 0}
+#contact{padding:40px;background:#162f5d;color:white;border-radius:20px}
+#contact p,#contact small{color:#dae5ff}
+#contact h2{margin-bottom:10px}
+address{font-style:normal;background:#ffffff12;padding:12px 22px;border-radius:12px;align-self:center}
+address .row{padding:10px 0;overflow-wrap:anywhere;user-select:text}
+address .row+.row{border-top:1px solid #ffffff35}
+footer{padding:32px 0;font-size:14px;color:var(--gray)}
+@media(max-width:820px){
+.hero,.profile,.info,.pair{grid-template-columns:1fr;gap:22px}
+.hero{padding:44px 0;gap:44px}
+h1{font-size:clamp(36px,9.8vw,56px)}
+.hero p{font-size:16px}.actions{gap:18px;margin-top:24px;font-size:15px}
+section+section{padding:38px 0}
+article,#contact{padding:23px}h2{margin-bottom:18px}
+nav a:not(.btn){display:none}header{height:68px;gap:6px}.brand{font-size:17px;gap:6px}
+nav .btn{padding:6px 12px;font-size:14px}.note{padding:20px 16px 15px}.note h3{font-size:17px}
+.btn{padding:11px 15px;gap:8px}.note small{font-size:12px}.profile,.info{gap:10px}
+}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="#top"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#244fd8"/><path d="M6 10Q13 10 18 14Q23 10 30 10V25Q23 25 18 29Q13 25 6 25Z" fill="white"/><path d="M18 13V29" stroke="#244fd8" stroke-width="2"/><circle cx="25" cy="8" r="4" fill="#ffbd49"/></svg>徐老师的自习室</a>
+<nav><a href="#study">辅导方式</a><a href="#teacher">认识徐老师</a><a href="#faq">常见问题</a><a class="btn" href="#contact">联系老师</a></nav>
+</header>
+<main>
+<section class="hero">
+<div>
+<div class="tag">高中为主 · 兼顾初中 · 线上辅导</div>
+<h1>从一道错题，<br>学会<em>一类题<svg viewBox="0 0 220 16" aria-hidden="true"><path d="M4 12 Q90 -3 215 8" fill="none" stroke="#ffb940" stroke-width="7" stroke-linecap="round"/></svg></em>。</h1>
+<p>数学、英语、物理、化学、生物</p>
+<p>带上你卡住的那一步。我们一起理清思路，再换一道题，试试能不能自己做出来。</p>
+<div class="actions"><a class="btn" href="#study">我适合哪种辅导 <span>↓</span></a><a href="#teacher">家长看这里 ↗</a></div>
+</div>
+<div class="note">
+<div class="row"><small>随堂小实验</small><small>数学 · 二次函数</small></div>
+<h3>把 x 换成 x − 2，图像往哪移？</h3>
+<svg class="graph" viewBox="0 0 440 208" role="img" aria-label="虚线是原抛物线，蓝色实线是平移后的抛物线">
+<defs><pattern id="grid" width="40" height="40" x="20" y="10" patternUnits="userSpaceOnUse"><path d="M0 40V0H40" fill="none" stroke="#d5e2fa" stroke-width="1.5"/></pattern></defs><rect width="440" height="208" fill="url(#grid)"/><path d="M18 170H424l-7 -4m7 4 -7 4M220 194V12l-4 7m4 -7 4 7" fill="none" stroke="#7384a1" stroke-width="1.4"/>
+<g fill="#495e80" font-size="14" font-family="Georgia" font-style="italic"><text x="421" y="190">x</text><text x="230" y="18">y</text><text x="202" y="189">O</text><text x="98" y="44">y = x²</text></g>
+<path d="M142 17.9 Q220 322.1 298 17.9" stroke="#90a0bd" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+<g id="curve" transform="translate(80 0)"><path d="M142 17.9 Q220 322.1 298 17.9" stroke="#244fd8" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="220" cy="170" r="7" fill="#ffab25" stroke="white" stroke-width="2"/><text id="point" x="220" y="194" fill="#244fd8" font-size="15" text-anchor="middle">(2, 0)</text></g>
+</svg>
+<label class="row"><span style="white-space:nowrap">拖动试试</span><input id="shift" type="range" min="-3" max="3" value="2" aria-label="水平平移量 h"><output id="amount" for="shift">h = 2</output></label>
+<p aria-live="polite" id="answer">y = (x − 2)²，向右移 2 格。令括号内为 0，就找到了顶点的横坐标。</p>
+</div>
+</section>
+<section id="study">
+<div class="tag">给同学</div><h2>你现在卡在哪一步？</h2>
+<div class="pair">
+<article><small>01　概念还没弄懂，做题常常无从下手</small><h3>线上一对一</h3>
+<p>从课本概念讲起，用例题串起知识点。哪一步没跟上，随时打断我。</p>
+<ul><li>屏幕共享，配合手写板推演和课件讲解。</li><li>可以用你手头的教辅，也可以由我来选。</li><li>每课时 60 分钟，按需要调整讲解与练习的比例。</li></ul></article>
+<article><small>02　答案看得懂，换道题就不会了</small><h3>录屏题解</h3>
+<p>把题目、参考答案和自己的尝试发来。我会从你卡住的地方讲起，说清为什么想到这一步。</p>
+<ul><li>语音配合手写，录下完整解题过程。</li><li>难点可以反复回看，也可以建档整理错题。</li><li>可选疑难题、50 题题解包或整套试卷分析。</li></ul></article>
+</div>
+<p class="tip">拿不准怎么选？找一道最近做错的题，先说说你是在哪一步开始犹豫的。</p>
+</section>
+<section class="profile" id="teacher">
+<div><div class="tag">给家长</div><h2>您好，我是徐老师。</h2><p>我希望孩子在听完讲解后，能合上答案，用自己的话把思路再讲一遍。能说清为什么这样做，是独立解题的第一步。</p></div>
+<dl>
+<dt>教育背景</dt><dd>东南大学本科（2018–2022）<br>中国科学院大学博士研究生（2022 年入学）</dd>
+<dt>教学经历</dt><dd>2020–2021 年，曾任掌门一对一教师、题拍拍题解组教师，参与线上教学与题目解析。</dd>
+<dt>高考与竞赛经历</dt><dd>2018 年安徽高考理科 657 分，全省第 1503 名。全国卷Ⅰ数学 130+，理综 270+。曾获全国高中生化学竞赛初赛省级二等奖、全国大学生英语竞赛全国三等奖。</dd>
+</dl>
+</section>
+<section class="info" id="faq">
+<div><div class="tag">开始之前</div><h2>常见问题</h2></div>
+<div>
+<details open><summary>如何计费？什么时候付款？</summary><p>一对一按小时计费，前 10 小时和后续课时分别报价。题解可按 50 题一组或整卷（约 22 题）计费，具体费用请提前沟通。先上课，后付费。课时较多时可拟定协议。</p></details>
+<details><summary>初中也可以辅导吗？</summary><p>可以。初高中均可咨询数学、英语、物理、化学和生物。请告诉我所在年级和学校目前的教学进度。</p></details>
+<details><summary>第一次沟通需要准备什么？</summary><p>准备一道有代表性的错题和自己的解题过程即可。如果是家长来咨询，也可以先聊聊孩子平时做作业时最常遇到的困难。</p></details>
+</div></section>
+<section class="info" id="contact">
+<div><small>学生和家长都可以联系</small><h2>先聊聊你的问题</h2><p>添加时请备注年级和科目，例如「高二物理」。</p></div>
+<!-- 在下面两行分别把“暂未公开”替换为你的微信号和 QQ 号 -->
+<address><div class="row"><b>微信</b><span>暂未公开</span></div>
+<div class="row"><b>QQ</b><span>暂未公开</span></div></address>
+</section>
+</main>
+<footer>徐老师的自习室<a href="#top">回到顶部 ↑</a></footer>
+<script>
+const get=id=>document.getElementById(id);
+function draw(){
+ const h=Number(get('shift').value), n=Math.abs(h);
+ get('curve').setAttribute('transform','translate('+40*h+' 0)');
+ get('amount').textContent='h = '+h;
+ get('point').textContent='('+h+', 0)';
+ get('answer').textContent=h?'y = (x '+(h>0?'−':'+')+' '+n+')²，向'+(h>0?'右':'左')+'移 '+n+' 格。令括号内为 0，就找到了顶点的横坐标。':'y = x²，两条曲线重合，顶点回到原点 (0, 0)。';
+}
+get('shift').addEventListener('input',draw);draw();
+</script>
+</body>
+</html>
